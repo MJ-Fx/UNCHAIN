@@ -1,0 +1,75 @@
+unchain-blog/
+│
+├── index.html                          # Homepage
+├── about.html                          # About UNCHAIN
+├── contact.html                        # Contact & community form
+├── resources.html                      # Help & recovery resources
+│
+├── pages/
+│   ├── mind-perspective.html           # Addiction from mind/psychology view
+│   ├── social-effects.html             # Social impact of addiction
+│   ├── economic-effects.html           # Economic consequences
+│   ├── religious-perspective.html      # Spiritual/religious recovery
+│   ├── personal-stories.html           # Real recovery stories (listing)
+│   ├── story-detail.html               # Individual story page template
+│   └── research-facts.html             # Scientific studies & curios facts
+│
+├── blog/
+│   ├── post-1-mind-addiction.html      # Detailed blog post 1
+│   ├── post-2-social-stigma.html       # Detailed blog post 2
+│   ├── post-3-economics-recovery.html  # Detailed blog post 3
+│   ├── post-4-spiritual-healing.html   # Detailed blog post 4
+│   └── post-5-recovery-journey.html    # Detailed blog post 5
+│
+├── css/
+│   ├── style.css                       # Main stylesheet
+│   ├── animations.css                  # Floating objects, transitions
+│   ├── responsive.css                  # Mobile/tablet responsiveness
+│   └── components.css                  # Cards, forms, FAQ, popups
+│
+├── js/
+│   ├── main.js                         # Global functionality
+│   ├── animations.js                   # Floating objects, loop animations
+│   ├── interactions.js                 # FAQ, forms, popups, fact buttons
+│   ├── infinite-loop.js                # Horizontal scrolling message
+│   └── search.js                       # Blog search functionality
+│
+├── assets/
+│   ├── images/
+│   │   ├── hero-bg.jpg
+│   │   ├── icons/
+│   │   │   ├── mind-icon.svg
+│   │   │   ├── social-icon.svg
+│   │   │   ├── economy-icon.svg
+│   │   │   └── spiritual-icon.svg
+│   │   ├── authors/
+│   │   │   ├── author-1.jpg
+│   │   │   └── author-2.jpg
+│   │   └── stories/
+│   │       ├── story-1.jpg
+│   │       └── story-2.jpg
+│   │
+│   └── fonts/
+│       └── (custom fonts if any)
+│
+├── includes/
+│   ├── header.html                     # Navbar (reusable)
+│   ├── footer.html                     # Footer (reusable)
+│   ├── infinity-loop.html              # Horizontal loop component
+│   └── sidebar.html                    # Sidebar with categories, recent posts
+│
+├── data/
+│   └── blog-posts.json                 # Blog post metadata (for dynamic loading)
+│
+├── forms/
+│   ├── subscribe.html                  # Newsletter form
+│   ├── share-story.html                # User story submission
+│   └── contact-form.html               # Contact form handler
+│
+├── interactives/
+│   ├── faq.html                        # FAQ component
+│   ├── quiz.html                       # Interactive quiz "Do you know addiction?"
+│   ├── facts-carousel.html             # Curios facts slideshow
+│   └── popup-trigger.html              # Popup modal component
+│
+└── README.md                           # Project documentation
